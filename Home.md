@@ -9,7 +9,7 @@ To trust your Root CA, select your operating system and follow the guide:
 * Android (Coming Soon)
 * iOS (Coming Soon)
 
-Special Instructions for certain browsers:
-* Firefox
+Additional Special Instructions for certain browsers:
+* [Firefox](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Configuring-Firefox-to-Respect-Your-Root-CA)
 
 
