@@ -1,0 +1,84 @@
+
+================================
+Trusting Your Root CA on Windows
+================================
+Complete this guide to trust your server's Root Certificate Authority (Root CA) on Windows.
+
+#. Ensure you have downloaded your Root CA
+
+#. Click the “Start” menu, type “mmc”, and select "Run as administrator" to access the Windows Management Console.
+
+   .. figure:: https://github.com/user-attachments/assets/c3e22ab6-d12e-4219-8ac5-f9c5dc348a64
+    :width: 100%
+    :alt: Windows MMC
+
+    When prompted with the “User Account Control” window, select “Yes” to allow this program to run.
+
+#. When the Management Console opens, navigate to *File > Add/Remove Snap-in*.
+
+   .. figure:: https://github.com/user-attachments/assets/52945db8-ce52-4290-bea3-c7830a7634cb
+    :width: 50%
+    :alt: Windows Console Root
+
+#. Select “Certificates” in the left side menu, then “Add”. This will open another window.
+
+   .. figure:: https://github.com/user-attachments/assets/63e8e187-7943-43aa-9261-47d08c7c53ea
+    :width: 50%
+    :alt: Add Certificates
+
+#. Select “Computer account” and click “Next". Leave defaulted options on the next screen and click “Finish”.
+
+   .. figure:: https://github.com/user-attachments/assets/25b0b0f7-6aff-4d71-b6a3-6f4206156527
+    :width: 50%
+    :alt: Add Snap-in
+
+#. When you return to the “Add or Remove Snap-ins” page, ensure “Certificates (Local Computer)” exists under “Console Root” in the “Selected snap-ins” section, then click “OK”.
+
+
+   .. figure:: https://github.com/user-attachments/assets/fe33e9fb-99e6-4e53-b449-3f25ce12750f
+    :width: 50%
+    :alt: Snap-in Selected
+
+#. In the left hand menu of the Management Console, navigate to Certificates (Local Computer) > Trusted Root Certification Authorities > Certificates.
+
+   .. figure:: https://github.com/user-attachments/assets/ed7456c7-ba37-4c51-91c5-020583d03b9b
+    :width: 50%
+    :alt: Certificates in Management Console
+
+#. Right click on the “Certificates” directory, then navigate to *All Tasks > Import*.
+
+   .. figure:: https://github.com/user-attachments/assets/f8059b86-1223-4e6c-9074-4759ba4a818e
+    :width: 50%
+    :alt: Import certificate
+
+#. Click “Next” on the first page of the Certificate Import Wizard, then browse to the location where you saved the downloaded certificate and open it.  Then click "Next".
+
+   .. figure:: https://github.com/user-attachments/assets/34bedab2-edb8-417c-8217-aa0859ca2c02
+    :width: 50%
+    :alt: Import cert wizard
+
+#. On the “Certificate Store” window, ensure that it says “Trusted Root Certificate Authorities” and click “Next”.  Then click "Finish" on the final screen.
+
+   .. figure:: https://github.com/user-attachments/assets/db92012a-d8eb-4a52-b279-5ee286c7c7ea
+    :width: 50%
+    :alt: Import cert wizard
+
+#. Select “OK” when the import is successful.
+
+   .. figure:: https://github.com/user-attachments/assets/f6a2f6cc-29aa-4002-9486-770077dd4c05
+    :width: 20%
+    :alt: Import success!
+
+#. Verify your server's Local Root CA certificate is in the “Certificates” folder:
+
+   .. figure:: https://github.com/user-attachments/assets/d082ee5f-e45a-4a51-926f-79e41bf4f785
+    :width: 50%
+    :alt: Successful cert install
+
+#. You can save the console settings (where we added a snap-in), if desired. The CA certificate will remain imported to the CA certificate store either way, and you will likely use this guide if you need to import a new certificate.
+
+   .. figure:: https://github.com/user-attachments/assets/e59483d9-9c25-4de5-afc0-0d10e7cad83b
+    :width: 20%
+    :alt: Console settings
+
+#. If using Firefox, complete this final step.
