@@ -1,3 +1,8 @@
+* [Windows/Mac](#windowsmac)
+* [Debian/Ubuntu](#debianubuntu)
+* [Arch/Garuda/CentOS/Fedora](#archgarudacentosfedora)
+* [Android](#android)
+
 # Windows/Mac
 
 1. Open Firefox and enter `about:config` in the URL bar. Accept any warnings that appear
