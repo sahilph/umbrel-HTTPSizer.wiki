@@ -27,7 +27,7 @@ In the output it should say `1 added` if it was successful. For most application
 <br /><br /><br />
 4. If you are using Firefox, complete [this final step](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Configuring-Firefox-to-Respect-Your-Root-CA#debianubuntu)
 
-If you are using Chrome or Brave, complete [this final step]
+If you are using Chrome or Brave, complete [this final step](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Configuring-Chrome-to-Respect-Your-Root-CA-(Linux-Only))
 
 # Arch/Garuda
 
