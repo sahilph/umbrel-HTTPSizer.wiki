@@ -7,10 +7,10 @@ To trust your Root CA, select your operating system and follow the guide:
 (_Note_: You will have to do this on every device from which you will be accessing your Umbrel.)
 
 * [Windows](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Trusting-Your-Root-CA-on-Windows)
-* Linux (Coming Soon)
-* Mac (Coming Soon)
-* Android (Coming Soon)
-* iOS (Coming Soon)
+* [Linux](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Trusting-Your-Root-CA-on-Linux)
+* [Mac](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Trusting-Your-Root-CA-on-Mac)
+* [Android](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Trusting-Your-Root-CA-on-Android)
+* [iOS](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Trusting-Your-Server%E2%80%99s-Root-CA-on-iOS)
 
 Additional Special Instructions for certain browsers:
 * [Firefox](https://github.com/sahilph/umbrel-HTTPSizer/wiki/Configuring-Firefox-to-Respect-Your-Root-CA)
